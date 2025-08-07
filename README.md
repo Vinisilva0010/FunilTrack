@@ -1,36 +1,128 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎯 FunilTrack Pro - Automação de Vendas Inteligente
 
-## Getting Started
+Uma solução moderna e intuitiva para acompanhar oportunidades de vendas através de um sistema Kanban visual, desenvolvida com Next.js, TypeScript e shadcn/ui.
 
-First, run the development server:
+## ✨ Características
 
+- 📊 **Sistema Kanban Visual**: 4 estágios de vendas (Lead → Contato Feito → Proposta Enviada → Fechamento)
+- 💰 **Métricas em Tempo Real**: Valor total em aberto, taxa de conversão, tempo médio por etapa
+- 🎯 **Drag & Drop**: Mova oportunidades entre estágios facilmente
+- 💾 **Persistência Local**: Dados salvos automaticamente no localStorage
+- 📱 **Responsivo**: Interface otimizada para desktop e mobile
+- ⚡ **Performance**: Carregamento rápido e interações fluidas
+
+## 🚀 Tecnologias
+
+- **Next.js 15** com App Router
+- **TypeScript** para tipagem segura
+- **TailwindCSS** para estilização
+- **shadcn/ui** para componentes de interface
+- **@hello-pangea/dnd** para drag and drop
+- **Lucide React** para ícones
+
+## 🎯 Funcionalidades
+
+### 📋 Gestão de Oportunidades
+- ➕ Adicionar novas oportunidades com modal intuitivo
+- 🔄 Arrastar e soltar entre estágios
+- 🗑️ Remover oportunidades concluídas
+- 💰 Visualizar valor e data de cada oportunidade
+
+### 📊 Dashboard de Métricas
+- 💵 **Valor Total em Aberto**: Soma de todas as oportunidades ativas
+- 📈 **Taxa de Conversão**: Percentual de oportunidades fechadas
+- ⏱️ **Tempo Médio**: Tempo médio por oportunidade
+- 🎯 **Total de Oportunidades**: Visão geral do pipeline
+
+### 🎨 Interface
+- 🌈 Design moderno com cores diferenciadas por estágio
+- 🔍 Informações claras em cada card
+- 📱 Layout responsivo para todos os dispositivos
+- ⚡ Animações suaves e feedback visual
+
+## 🏃‍♂️ Como Executar
+
+### Pré-requisitos
+- Node.js 18+ 
+- npm ou yarn
+
+### Instalação
 ```bash
+# Clone o repositório
+git clone <url-do-repositorio>
+
+# Entre no diretório
+cd funiltrack-pro
+
+# Instale as dependências
+npm install
+
+# Execute o projeto
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+O projeto estará disponível em `http://localhost:3000`
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📦 Estrutura do Projeto
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+src/
+├── app/                 # Next.js App Router
+├── components/          # Componentes React
+│   ├── ui/             # Componentes shadcn/ui
+│   ├── KanbanBoard.tsx # Componente principal
+│   ├── KanbanColumn.tsx # Coluna do Kanban
+│   ├── OpportunityCard.tsx # Card de oportunidade
+│   ├── MetricsPanel.tsx # Painel de métricas
+│   └── AddOpportunityModal.tsx # Modal de nova oportunidade
+├── hooks/              # Hooks customizados
+│   ├── useLocalStorage.ts # Gerenciamento do localStorage
+│   └── useOpportunities.ts # Lógica de oportunidades
+├── types/              # Definições TypeScript
+└── lib/                # Utilitários
+```
 
-## Learn More
+## 🎨 Capturas de Tela
 
-To learn more about Next.js, take a look at the following resources:
+### Dashboard Principal
+- Visão completa do funil de vendas
+- Métricas em tempo real no topo
+- 4 colunas organizadas por estágio
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Cards de Oportunidade
+- Nome do cliente
+- Valor da oportunidade em R$
+- Data da última movimentação
+- Botão de exclusão
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Modal de Nova Oportunidade
+- Formulário simples e direto
+- Validação de campos
+- Seleção de estágio inicial
 
-## Deploy on Vercel
+## 🔮 Próximas Funcionalidades
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- 📈 Gráficos de desempenho
+- 📅 Filtros por data
+- 🔍 Busca de oportunidades
+- 📧 Integração com email
+- 🔄 Sincronização em nuvem
+- 👥 Suporte multi-usuário
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🤝 Contribuição
+
+Contribuições são bem-vindas! Sinta-se à vontade para:
+
+1. Fazer fork do projeto
+2. Criar uma branch para sua feature
+3. Commit suas mudanças
+4. Push para a branch
+5. Abrir um Pull Request
+
+## 📄 Licença
+
+Este projeto está sob a licença MIT. Veja o arquivo LICENSE para mais detalhes.
+
+---
+
+Desenvolvido com ❤️ para facilitar a vida de vendedores e empreendedores.
